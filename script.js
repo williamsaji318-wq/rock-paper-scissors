@@ -55,8 +55,6 @@ function findWinner() {
         return ++userScore;
     } else if (x === "SCISSORS" && y === "ROCK") {
         return ++computerScore;
-    } else if ( x === "ROCK" && y === "SCISSORS") {
-        return ++userScore;
     } else if (x === "PAPER" && y === "SCISSORS") {
         return ++computerScore;
     } else if (x === "SCISSORS" && y === "PAPER") {
