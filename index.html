@@ -4,7 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissors!</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+    body {
+    background-color: rgb(241, 241, 138);
+    }
+    #header {
+    text-align: center;
+    background-color: white;
+    border: 5px solid black;
+    }
+    #verity {
+    display: block;
+    margin: 10px auto;
+    border-radius: 50%;
+    }
+
+button {
+    padding: 25px 80px;
+    display: block;
+    margin: 45px auto;
+    background-color: red;
+    color: white;
+    font-size: larger;
+    border: 10px black bold;
+    }
+</style>
 </head>
 <body>
     <div id="header">
@@ -12,7 +36,11 @@
         <h2 style="color: rgb(3, 206, 3);">Win and your life is spared :D</h2>
         <h2 style="color: red;">Lose and die :[</h2>
     </div>
-    <img src="images/verity.png" alt="a picture of verity">
-<script src="./script.js"></script>
+    <img src="images/verity.jpeg" alt="a picture of verity" id="verity">
+    <button>START</button>
+<script>
+    const button = document.querySelector("button");
+    button.addEventListener("click",() => window.location.href = "game.html" )
+</script>
 </body>
 </html>

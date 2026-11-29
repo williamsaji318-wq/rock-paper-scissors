@@ -1,10 +1,11 @@
-#header {
-    text-align: center;
-    background-color: white;
-    border: 5px solid black;
-
-}
-
 body {
     background-color: rgb(241, 241, 138);
 }
+
+
+div {
+    text-align: center;
+    background-color: white;
+    border: 5px solid black;
+    }
+
